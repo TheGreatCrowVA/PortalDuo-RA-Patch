@@ -1,4 +1,4 @@
-# PortalDuo
+# PortalDuo - Now with retroachievements
 
 A Skylanders Portal of Power on your second screen.
 
