@@ -1,6 +1,8 @@
-# PortalDuo - Now with retroachievements
+# PortalDuo - Now with RA Support
 
 A Skylanders Portal of Power on your second screen.
+This is the same as the original PortalDuo, but with a newer [Dolphin](https://dolphin-emu.org) build.
+This way, RetroAchievements work !
 
 PortalDuo is a modified build of the [Dolphin](https://dolphin-emu.org) emulator for Android,
 made for dual-screen handhelds like the **AYN Thor**. The game runs on the top screen; the
@@ -9,6 +11,7 @@ no pausing.
 
 It's an unofficial fan project by **Spymanser**. It isn't made or approved by the Dolphin team,
 Activision, Toys for Bob or Nintendo.
+RA Support made by **TheGreatCrowVA**
 
 <p>
   <img src="docs/portal-screen.png" width="49%" alt="The portal screen: figures by element, with tabs">
