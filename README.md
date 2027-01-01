@@ -13,11 +13,6 @@ It's an unofficial fan project by **Spymanser**. It isn't made or approved by th
 Activision, Toys for Bob or Nintendo.
 RA Support made by **TheGreatCrowVA**
 
-<p>
-  <img src="docs/portal-screen.png" width="49%" alt="The portal screen: figures by element, with tabs">
-  <img src="docs/immersive.png" width="49%" alt="Immersive view: one page per Skylander">
-</p>
-
 ## What it does
 
 - **Portal on the second screen.** Every figure in your folder as a tile, grouped by game or by
